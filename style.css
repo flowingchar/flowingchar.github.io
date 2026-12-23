@@ -1,0 +1,63 @@
+*{box-sizing:border-box}
+:root{--bg:#fafaf7;--fg:#191a18;--sub:#585b58;--line:#dbddd7;--red:#eb4b23;--card:#fff;--dots:#d9dad3}
+.dark{color-scheme:dark;--bg:#181917;--fg:#fafaf6;--sub:#c1c1bc;--line:#373934;--red:#ff7047;--card:#20211e;--dots:#43443f}
+html{scroll-behavior:smooth;scroll-padding-top:25px}
+body{margin:auto;width:min(88%,1120px);color:var(--fg);background:var(--bg);font:15px Arial,"PingFang SC","Microsoft YaHei",sans-serif}
+a,button{color:inherit;text-decoration:none;display:inline-flex;gap:9px;align-items:center;transition:transform .2s}
+button{border:none;background:none;cursor:pointer;padding:6px}
+svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+header,nav,.actions,footer,.meta,h3,#list a{display:flex;align-items:center}
+header{height:87px;border-bottom:1px solid var(--line);gap:17px}
+.brand{font-size:22px;font-weight:bold;letter-spacing:-1px}
+nav{margin-left:auto;gap:33px;border-right:1px solid var(--line);padding-right:30px}
+#lang{font:bold 14px monospace}
+a:hover,button:hover{color:var(--red)}
+.hero{display:grid;grid-template-columns:53% 47%;align-items:center;padding:40px 0 56px}
+.meta,figcaption,small,#list small{font:12px monospace;letter-spacing:1.1px;color:var(--sub)}
+.meta{gap:12px}
+.meta span{opacity:.45}
+i{background:var(--red);width:8px;height:8px;border-radius:50%}
+h1{font-size:min(6.8vw,87px);letter-spacing:-.065em;margin:24px 0 20px;line-height:1.04}
+b{color:var(--red)}
+p{color:var(--sub);line-height:1.85;margin:0}
+.intro p{font-size:17px;width:90%;max-width:465px}
+.actions{margin-top:32px;gap:30px;font-weight:500}
+.github{background:var(--fg);color:var(--bg);padding:13px 19px;border-radius:8px;font-weight:bold}
+.github:hover{background:var(--red);color:white}
+.github svg:last-child,.more svg{width:15px}
+figure{margin:0;position:relative;aspect-ratio:1.22;background:radial-gradient(var(--dots) .85px,transparent 1px) center / 17px 17px}
+canvas{width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y}
+canvas:active{cursor:grabbing}
+figcaption,#play{position:absolute;bottom:0;background:var(--bg)}
+figcaption{font-size:10px;left:0;padding:6px 8px 6px 0}
+#play{right:0;border:1px solid var(--line);border-radius:50%;height:32px;width:32px;justify-content:center}
+#play svg{width:14px;stroke-width:3}
+section,footer{border-top:1px solid var(--line);padding:38px 0 60px}
+h2{display:inline-flex;align-items:center;gap:13px;font-size:26px;letter-spacing:-.04em;margin:0 0 27px}
+h2:before{content:"";height:21px;width:5px;transform:skew(-15deg);background:var(--red)}
+.more{float:right;color:var(--sub);font-size:14px;margin-top:7px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cards a{display:flex;align-items:stretch;flex-direction:column;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--card);padding-bottom:23px}
+.cards a:hover{transform:translateY(-4px);border-color:var(--red)}
+.art{height:158px;background:var(--tint);color:var(--ink)}
+.art svg{width:100%;height:100%;stroke-width:1.25}
+#layers{--tint:#fbece1;--ink:#d75226}
+#graph{--tint:#e6eefb;--ink:#345dbe}
+#chaos{--tint:#e4f1e8;--ink:#197963}
+.dark .art{filter:invert(1) hue-rotate(180deg)}
+.cards :is(h3,p,small){margin:0 22px}
+.cards h3{margin-top:11px;justify-content:space-between;font-size:23px;letter-spacing:-.045em}
+.cards p{font-size:15px;line-height:1.75;flex:1}
+.cards small{margin-top:12px;letter-spacing:0}
+#list a{border-top:1px solid var(--line);padding:22px 0;font-size:18px}
+#list small{margin-left:auto;margin-right:20px}
+footer{justify-content:space-between;color:var(--sub);font-size:14px}
+@media(max-width:850px){
+.cards{gap:12px}.cards :is(h3,p,small){margin-inline:14px}.intro p{font-size:15px}.art{height:130px}}
+@media(max-width:720px){
+header{height:70px;gap:6px;font-size:14px}.brand{font-size:18px;gap:5px}.brand img{width:25px}nav{gap:14px;padding-right:10px}
+.hero,.cards{grid-template-columns:1fr}.hero{gap:30px;padding:48px 0 30px}h1{font-size:13.7vw;margin:20px 0}.intro p{width:100%;font-size:16px}.actions{margin-top:24px}
+figure{width:min(100%,450px);justify-self:center}h2{font-size:21px;gap:9px}.more{margin-top:3px;font-size:13px}.cards{gap:20px}.art{height:155px}.cards :is(h3,p,small){margin-inline:20px}
+#list a{font-size:16px;flex-wrap:wrap}#list small{order:-1;width:100%}#list svg{margin-left:auto}section{padding:29px 0 40px}}
+@media(max-width:400px){.brand{font-size:0}nav{gap:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none}}

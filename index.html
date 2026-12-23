@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zhou Jintian · flowingchar</title>
+<meta name="description" content="Zhou Jintian at UCAS in Beijing. Operating systems, AI runtimes, computational experiments and study notes.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="main.js"></script>
+<body id="top">
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="gh" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 1a11 11 0 0 0-3.48 21.44c.55.1.75-.24.75-.53v-2.05c-3.06.66-3.7-1.3-3.7-1.3-.5-1.27-1.22-1.61-1.22-1.61-1-.68.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.57 1.2 3.2.91.1-.71.38-1.2.7-1.47-2.44-.28-5.01-1.22-5.01-5.44 0-1.2.43-2.19 1.13-2.96-.11-.28-.49-1.4.11-2.92 0 0 .93-.3 3.03 1.13a10.5 10.5 0 0 1 5.51 0c2.1-1.43 3.02-1.13 3.02-1.13.61 1.52.23 2.64.12 2.92.7.77 1.13 1.76 1.13 2.96 0 4.23-2.58 5.16-5.03 5.43.4.35.75 1.02.75 2.06v3.01c0 .3.2.64.76.53A11 11 0 0 0 12 1"/></symbol>
+</svg>
+<header><a class="brand" href="#top"><img src="mark.svg" width="34" alt="">flowingchar</a>
+<nav><a href="#projects" data-en="Projects">项目</a><a href="#notes" data-en="Notes">笔记</a></nav>
+<button id="lang">EN</button><button id="theme" aria-label="切换主题" title="Dark / Light"><svg viewBox="0 0 24 24"><path d="M21 14A9.2 9.2 0 0 1 10 3a9.2 9.2 0 1 0 11 11Z"/></svg></button></header>
+<main>
+<div class="hero">
+<div class="intro">
+<div class="meta"><i></i> BEIJING, CN <span>/</span> UCAS</div>
+<h1>Zhou Jintian<b>.</b></h1>
+<p data-en="I study at the University of Chinese Academy of Sciences in Beijing. I explore operating systems, parallel computing and AI runtimes through code and visualization.">我在中国科学院大学读书，关注操作系统、并行计算和 AI 运行时。喜欢写代码做实验，也喜欢把抽象的原理画出来。</p>
+<div class="actions"><a class="github" href="https://github.com/flowingchar"><svg><use href="#gh"/></svg>GitHub<svg><use href="#out"/></svg></a><a href="#projects"><span data-en="Explore projects">浏览项目</span><svg viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a></div>
+</div>
+<figure><canvas aria-label="三叶结 · Trefoil knot"></canvas><figcaption>FIG. 01 &nbsp; / &nbsp; TREFOIL KNOT</figcaption><button id="play" title="暂停 / 播放"></button></figure>
+</div>
+<section id="projects"><h2 data-en="Selected projects">精选项目</h2><a class="more" href="https://github.com/flowingchar?tab=repositories"><span data-en="All repositories">全部仓库</span><svg><use href="#out"/></svg></a>
+<div class="cards">
+<a href="https://github.com/flowingchar/astrum">
+<div class="art" id="layers"></div>
+<h3>Astrum<svg><use href="#out"/></svg></h3><p data-en="Studying FreeBSD internals and how operating systems manage heterogeneous computing resources.">研读 FreeBSD 内核，探索操作系统如何管理异构计算资源。</p><small>FreeBSD &nbsp; / &nbsp; OS Internals</small></a>
+<a href="https://github.com/flowingchar/ai-runtime-experiment">
+<div class="art" id="graph"></div>
+<h3>AI Runtime<svg><use href="#out"/></svg></h3><p data-en="A runtime prototype that schedules model calls and tools through a shared execution interface.">用统一的执行接口调度模型和工具，实验 AI 程序如何在中断后恢复。</p><small>Runtime &nbsp; / &nbsp; Scheduling</small></a>
+<a href="https://flowingchar.github.io/Double-pendulum-visualizer/">
+<div class="art" id="chaos"></div>
+<h3>Chaotic Art<svg><use href="#out"/></svg></h3><p data-en="An interactive pendulum simulation. Change the initial angles and watch nearby paths diverge.">交互式多重摆模拟。微调初始角度，观察近乎重合的轨迹如何逐渐分离。</p><small>Physics &nbsp; / &nbsp; Visualization</small></a>
+</div></section>
+<section id="notes"><h2 data-en="Study notes">学习笔记</h2>
+<div id="list"></div></section>
+</main>
+<footer>© Zhou Jintian<a href="#top"><span data-en="Back to top">回到顶部</span> ↑</a></footer>
+</body></html>
